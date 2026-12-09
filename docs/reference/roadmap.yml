@@ -14,5 +14,5 @@ phases:
 done_means:
   - {item: "The worker reads each role's seed from the handbook at a pinned commit", status: done, evidence: "https://github.com/MWest2020/habitat/pull/44"}
   - {item: "No per-repository role copies left", status: done, evidence: "https://github.com/MWest2020/habitat/pull/45"}
-  - {item: "An execution role for the designer (ontwerper)", status: open, evidence: "https://github.com/MWest2020/habitat/pull/56"}
+  - {item: "An execution role for the designer (ontwerper): built in #56 with its seed in handbook#46 (21 Nov 2026), and used for the Bazibo brand rounds 2 and 3 that Mark approved (bazibo#94, bazibo#97)", status: done, evidence: "https://github.com/MWest2020/bazibo/pull/97"}
   - {item: "The reviewer runs the project's tests itself", status: open, evidence: "https://github.com/MWest2020/habitat/blob/main/worker/settings/reviewer.json"}
